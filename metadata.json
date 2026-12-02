@@ -1,0 +1,6 @@
+{
+  "name": "RevLedger — Sales & Revenue Analysis Dashboard",
+  "description": "Interactive sales and revenue analytics workbench with Excel, CSV, and database import, KPI tracking, cross-filtered charts, slicers, and automated business insights.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
